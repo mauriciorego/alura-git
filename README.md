@@ -1,1 +1,2 @@
 "# alura-git" 
+Nota informação
